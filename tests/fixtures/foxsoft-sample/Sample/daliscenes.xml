@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<Dali HmiLabel="Sample" DateAndVersion="22.11.2026, FoxoftDali v.1.8.37.22 (x64) Basic+DWeb+Mqtt" HmiInfo="Count DaliBuses: 2" UserRemark="">
+  <Screen Label="Lights">
+    <DaliScenes/>
+    <MetaScenes>
+      <Scene SceneId="1" SceneLabel="Kitchen on" SceneType="OnScene" SceneScreen="0" SceneVisible="1">
+        <Commands>
+          <Command Address="1" AddrType="G" CommandNum="288" Value="254" FadeTime="-1" DaliBusIndex="0" FoxComment="G1 Direct 254"/>
+          <Command Address="5" AddrType="A" CommandNum="5" Value="-1" FadeTime="-1" DaliBusIndex="0" FoxComment="A5 Recall max"/>
+          <Command Address="2" AddrType="G" CommandNum="152" Value="-1" FadeTime="-1" DaliBusIndex="0" FoxComment="G2 Query status"/>
+        </Commands>
+        <OnTriggers>
+          <OnTrigger WeekTimer="Every" Trigger="Time" Condition="None" Correction="+00:00">2011-01-01T07:00:00</OnTrigger>
+          <OnTrigger WeekTimer="Mo" Trigger="Dusk" Condition="None" Correction="+00:30"></OnTrigger>
+          <OnTrigger WeekTimer="Every" Trigger="Holiday" Condition="None" Correction="+00:00"></OnTrigger>
+        </OnTriggers>
+        <EventCommands>
+          <CDaliEvent AddrType="cA" CAddress="10" CInstance="1" CInstAddrType="IN" EventNum="2" WhatEventDo="CallScene" DaliBusIndex="0" FoxComment="cA10 IN1 short press"/>
+          <CDaliEvent AddrType="cA" CAddress="10" CInstance="1" CInstAddrType="IN" EventNum="2" WhatEventDo="PressButton" DaliBusIndex="0" FoxComment="button state"/>
+        </EventCommands>
+      </Scene>
+      <Scene SceneId="2" SceneLabel="Kitchen off" SceneType="OnScene" SceneScreen="0" SceneVisible="1">
+        <Commands>
+          <Command Address="1" AddrType="G" CommandNum="0" Value="-1" FadeTime="-1" DaliBusIndex="0" FoxComment="G1 Off"/>
+          <Command Address="0" AddrType="MG" CommandNum="0" Value="-1" FadeTime="-1" DaliBusIndex="-1" FoxComment="Meta group 0 Off"/>
+        </Commands>
+        <EventCommands>
+          <CDaliEvent AddrType="cA" CAddress="11" CInstance="0" CInstAddrType="IN" EventNum="2" WhatEventDo="CallScene" DaliBusIndex="0" FoxComment="cA11 IN0 short press"/>
+        </EventCommands>
+      </Scene>
+      <Scene SceneId="3" SceneLabel="Hall,,toggle" SceneType="ToggleScene" SceneScreen="0" SceneVisible="1">
+        <Commands>
+          <Command Address="0" AddrType="A" CommandNum="5" Value="-1" FadeTime="-1" DaliBusIndex="1" FoxComment="A0 Recall max"/>
+        </Commands>
+        <OffCommands>
+          <Command Address="0" AddrType="A" CommandNum="0" Value="-1" FadeTime="-1" DaliBusIndex="1" FoxComment="A0 Off"/>
+        </OffCommands>
+      </Scene>
+      <Scene SceneId="4" SceneLabel="Night" SceneType="OnScene" SceneScreen="0" SceneVisible="1">
+        <Commands>
+          <Command Address="1" AddrType="Undef" CommandNum="289" Value="-1" FadeTime="1" DaliUserSpec="Mem" DaliBusIndex="-1" FoxComment="Mem[1] = 1"/>
+          <Command Address="2" AddrType="G" CommandNum="17" Value="-1" FadeTime="-1" DaliBusIndex="1" FoxComment="G2 Go to scene 1"/>
+        </Commands>
+        <EventCommands>
+          <Command Address="1" AddrType="G" CommandNum="0" Value="-1" FadeTime="-1" WhatEventDo="CallSceneTo0" DaliBusIndex="0" FoxComment="cancel on G1 Off"/>
+        </EventCommands>
+        <NextScene SceneLabel="Night off" Delay="600"/>
+      </Scene>
+      <Scene SceneId="5" SceneLabel="Night off" SceneType="OnScene" SceneScreen="0" SceneVisible="1">
+        <Commands>
+          <Command Address="1" AddrType="Undef" CommandNum="289" Value="-1" FadeTime="0" DaliUserSpec="Mem" DaliBusIndex="-1" FoxComment="Mem[1] = 0"/>
+          <Command Address="0" AddrType="Undef" CommandNum="289" Value="500" FadeTime="0" DaliUserSpec="Pause" DaliBusIndex="-1" FoxComment="Pause 0.5 s"/>
+          <Command Address="0" AddrType="Undef" CommandNum="289" Value="-1" FadeTime="0" DaliUserSpec="RmtScene" SceneName="Kitchen off" DaliBusIndex="-1" FoxComment="Kitchen off"/>
+          <Command Address="0" AddrType="Undef" CommandNum="289" Value="-1" FadeTime="0" DaliUserSpec="RmtScene" SceneName="Missing scene" DaliBusIndex="-1" FoxComment="Missing scene"/>
+        </Commands>
+        <NextScene SceneLabel="Kitchen off" Delay="2.5"/>
+      </Scene>
+      <Scene SceneId="6" SceneLabel="Kitchen +" SceneType="DimmerSceneUp" SceneScreen="0" SceneVisible="1">
+        <Commands>
+          <Command Address="1" AddrType="G" CommandNum="3" Value="-1" FadeTime="-1" DaliBusIndex="0" FoxComment="G1 Step up"/>
+        </Commands>
+      </Scene>
+      <Scene SceneId="7" SceneLabel="Store kitchen scene" SceneType="OnScene" SceneScreen="0" SceneVisible="1">
+        <Commands>
+          <Command Address="1" AddrType="G" CommandNum="33" Value="-1" FadeTime="-1" DaliBusIndex="0" FoxComment="G1 Store DTR as scene"/>
+        </Commands>
+      </Scene>
+      <Scene SceneId="8" SceneLabel="Hall follows kitchen" SceneType="OnScene" SceneScreen="0" SceneVisible="1">
+        <Commands>
+          <Command Address="2" AddrType="G" CommandNum="288" Value="128" FadeTime="2" DaliBusIndex="1" FoxComment="G2 Direct 128"/>
+        </Commands>
+        <EventCommands>
+          <Command Address="1" AddrType="G" CommandNum="288" Value="-2" FadeTime="-1" WhatEventDo="CallScene" DaliBusIndex="0" FoxComment="on G1 Direct(&gt;0)"/>
+          <Command Address="1" AddrType="G" CommandNum="16" Value="-1" FadeTime="-1" WhatEventDo="CallScene" DaliBusIndex="0" FoxComment="on G1 Go to scene 0"/>
+        </EventCommands>
+        <ConditionScenes>
+          <ConditionScene SceneLabel="Night" Address="1" Value="0" DaliBusIndex="-1" FoxComment="Mem[1] = 0 -> Night"/>
+        </ConditionScenes>
+      </Scene>
+    </MetaScenes>
+  </Screen>
+</Dali>

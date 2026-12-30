@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<DaliNames HmiLabel="Sample" DaliBusesCount="2">
+  <BaseLanguage LangName="English" LangSign="EN" LangBtnTitle="" LangBtnTitle2="">
+    <Devices>
+      <Device Address="0" Label="" Label_b1="Hall ceiling"/>
+      <Device Address="1" Label="Kitchen ceiling" Label_b1=""/>
+      <Device Address="2" Label="Kitchen counter" Label_b1=""/>
+      <Device Address="5" Label="Fan" Label_b1="Towel rail"/>
+    </Devices>
+    <Groups>
+      <Group Address="1" Label="Kitchen" Label_b1=""/>
+      <Group Address="2" Label="" Label_b1="Hall"/>
+    </Groups>
+    <MetaGroups/>
+    <MemVals>
+      <MemVal MemIdx="1" Label="Night mode" ValType="0"/>
+    </MemVals>
+  </BaseLanguage>
+</DaliNames>

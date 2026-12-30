@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "foxdali"
+version = "0.1.0"
+description = "Foxtron DALI converters (DALI2net, DALInet over TCP; DALI232, DALIusb over a serial port), on top of python-dali"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+requires-python = ">=3.12"
+dependencies = ["python-dali>=0.16"]
+
+[project.optional-dependencies]
+foxsoft = ["pyyaml>=6"]
+serial = ["serialx>=1.11"]
+test = ["pytest>=8", "pyyaml>=6", "serialx>=1.11"]
+
+[project.urls]
+Source = "https://github.com/simonkuu/foxtron-dali-lib"
+Issues = "https://github.com/simonkuu/foxtron-dali-lib/issues"
+
+[tool.setuptools]
+packages = ["foxdali"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

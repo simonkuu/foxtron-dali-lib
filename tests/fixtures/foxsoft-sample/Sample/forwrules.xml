@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<DaliForwarding Version="1">
+  <BaseRules>
+    <Rules SrcDaliBusIndex="0" CommentSrcDaliBus="Ground floor">
+      <Rule AddrType="A" Addr="5" CmdNumStart="-1" CmdNumEnd="10" TrgDaliBusIndex="1" CommentRuleDescript="From A5 b0 To A5 b1"/>
+      <Rule AddrType="Bcast" Addr="0" CmdNumStart="0" CmdNumEnd="0" TrgDaliBusIndex="1" CommentRuleDescript="Broadcast off"/>
+    </Rules>
+  </BaseRules>
+</DaliForwarding>

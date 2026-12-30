@@ -1,0 +1,179 @@
+{
+ "bus": "b0",
+ "gear": [
+  {
+   "address": 0,
+   "device_types": [
+    6
+   ],
+   "groups": [
+    0,
+    15
+   ],
+   "level": 200,
+   "min_level": 86,
+   "max_level": 254,
+   "physical_min": 86,
+   "fade_time": 1,
+   "fade_rate": 7,
+   "scenes": {},
+   "colour_features": null
+  },
+  {
+   "address": 1,
+   "device_types": [
+    6
+   ],
+   "groups": [
+    0,
+    15
+   ],
+   "level": 0,
+   "min_level": 86,
+   "max_level": 254,
+   "physical_min": 86,
+   "fade_time": 1,
+   "fade_rate": 7,
+   "scenes": {},
+   "colour_features": null
+  },
+  {
+   "address": 2,
+   "device_types": [
+    6,
+    8
+   ],
+   "groups": [
+    1
+   ],
+   "level": 0,
+   "min_level": 86,
+   "max_level": 254,
+   "physical_min": 86,
+   "fade_time": 1,
+   "fade_rate": 7,
+   "scenes": {},
+   "colour_features": 128
+  },
+  {
+   "address": 3,
+   "device_types": [
+    6
+   ],
+   "groups": [
+    1,
+    2
+   ],
+   "level": 0,
+   "min_level": 86,
+   "max_level": 254,
+   "physical_min": 86,
+   "fade_time": 1,
+   "fade_rate": 7,
+   "scenes": {},
+   "colour_features": null
+  },
+  {
+   "address": 4,
+   "device_types": [
+    7
+   ],
+   "groups": [],
+   "level": 0,
+   "min_level": null,
+   "max_level": null,
+   "physical_min": null,
+   "fade_time": null,
+   "fade_rate": null,
+   "scenes": {},
+   "colour_features": null
+  },
+  {
+   "address": 5,
+   "device_types": [
+    7
+   ],
+   "groups": [],
+   "level": 254,
+   "min_level": null,
+   "max_level": null,
+   "physical_min": null,
+   "fade_time": null,
+   "fade_rate": null,
+   "scenes": {},
+   "colour_features": null
+  },
+  {
+   "address": 6,
+   "device_types": [
+    6
+   ],
+   "groups": [
+    0,
+    2
+   ],
+   "level": 120,
+   "min_level": 86,
+   "max_level": 254,
+   "physical_min": 86,
+   "fade_time": 0,
+   "fade_rate": 7,
+   "scenes": {},
+   "colour_features": null
+  },
+  {
+   "address": 10,
+   "device_types": [
+    6
+   ],
+   "groups": [
+    3
+   ],
+   "level": 0,
+   "min_level": 5,
+   "max_level": 254,
+   "physical_min": 5,
+   "fade_time": 4,
+   "fade_rate": 7,
+   "scenes": {},
+   "colour_features": null
+  }
+ ],
+ "devices": [
+  {
+   "address": 0,
+   "instance_types": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1
+   }
+  },
+  {
+   "address": 1,
+   "instance_types": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1
+   }
+  },
+  {
+   "address": 2,
+   "instance_types": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 0
+   }
+  },
+  {
+   "address": 3,
+   "instance_types": {
+    "0": 3
+   }
+  }
+ ],
+ "devices_scanned": true
+}

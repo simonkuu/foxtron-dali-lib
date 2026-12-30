@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<MetaGroups Version="1">
+  <MetaGroup Index="0" Label="Kitchen and hall" Screen="0" Visible="1">
+    <DaliGroup DaliBusIndex="0" GroupIndex="1"/>
+    <DaliGroup DaliBusIndex="1" GroupIndex="2"/>
+  </MetaGroup>
+</MetaGroups>
